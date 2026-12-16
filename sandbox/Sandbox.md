@@ -369,6 +369,72 @@ To:
   * 國語精選
   * 團體大合唱
   * 婚禮歌曲
+    * 張學友-你的名字我的姓氏
+    * 張國榮-今生今世
+    * 張國榮-為你鍾情
+    * 盧冠廷+譚嘉儀-陪著你走 
+    * 王菲-我願意
+    * 韋禮安-請你嫁給我 Marry Me
+    * 韋禮安-如果可以
+    * 蕭敬騰-Marry me 
+    * 范瑋琪-最重要的決定
+    * 陶喆-愛很簡單 
+    * 周杰倫-星晴 
+    * 方大同-好不容易 
+    * 周杰倫-告白氣球 
+    * 梁靜茹-小手拉大手
+    * 彭羚-小玩意 
+    * 鄭秀文-親密關係 
+    * 鄭秀文-唯獨你是不可取替
+    * 五月天+陳綺貞-私奔到月球
+    * 周杰倫-簡單愛
+    * 梁靜茹-黑白配
+    * 梁靜茹-愛你不是兩三天
+    * 林子祥-分分鐘需要你- 
+    * 陳奕迅 Eason Chan-天下無雙
+    * 五月天-因為你所以我 
+    * 五月天-戀愛ING
+    * 五月天-如果我們不曾相遇
+    * 田馥甄-小幸運 
+    * Ed Sheeran-Perfect-英語 
+    * George Benson+方大同-Nothing's Gonna Change My Love For You-英語
+    * Ellie Goulding-How Long Will I Love You-英語
+    * Jason Mraz-I'm Yours-英語
+    * Train-Marry Me-英語
+    * Whitney Houston-I Will Always Love You-英語 
+    * Westlife-I Do-英語
+    * Westlife-Beautiful In White-英語 
+    * Gloria Gaynor-Can't Take My Eyes Off You-英語 
+    * Dan+Shay+Justin Bieber-10,000 Hours-英語
+    * Luther Vandross+Mariah Carey-Endless Love-英語
+    * Christina Perri-A Thousand Years-英語
+    * Westlife-My Love-英語
+    * Backstreet Boys-As Long As You Love Me-英語
+    * Elvis Presley-Can't Help Falling in Love-英語
+    * Taylor Swift-Love Story-英語 
+    * Calum Scott-You Are The Reason-英語 
+    * Adam Levine-No One Else Like You-英語 
+    * CHEN (Chen)+Punch (Punch)-Everytime(劇集-太陽的後裔)-韓語
+    * GUMMY-You Are My Everything(劇集-太陽的後裔)-韓語
+    * Loco, Punch-Say Yes((劇集-月之戀人-步步驚心)-韓語
+    * Crush-Beautiful(劇集-鬼怪)-韓語
+    * 尹美萊 Yoon Mirae-Flower(劇集-愛的逼降)-韓語 
+    * IU-I Give You My Heart(劇集-愛的逼降)-韓語 
+    * 尹美萊 Yoon Mirae-Touch Love(劇集-主君的太陽)-韓語 
+    * Crush-Love You With All My Heart(劇集-淚之女王)-韓語
+    * BSS(부석순)(SEVENTEEN)-The Reasons of My Smiles(劇集-淚之女王)-韓語
+    * CNBLUE-Love Light-韓語
+    * 鄭恩地+徐仁國-All For You(劇集-請回答吧 1997)-韓語
+    * 다비치 DAVICHI-Sunset(劇集-愛的逼降)-韓語
+    * Suzy 秀智+BAEKHYUN伯賢-Dream-韓語
+    * Official髭男dism-115萬公里的底片(115万キロのフィルム)-日語
+    * Superfly-獻上愛的花束(愛をこめて花束を)-日語
+    * 嵐-One Love-日語 
+    * GReeeeN-奇蹟(キセキ)-日語 
+    * Mr.Children-365日-日語
+    * 秦基博-向日葵的約定(ひまわりの約束)-日語 
+    * 安室奈美惠-CAN YOU CELEBRATE?-日語
+    
   * 教會歌曲
   * 校園民歌
   * 歌唱比賽
