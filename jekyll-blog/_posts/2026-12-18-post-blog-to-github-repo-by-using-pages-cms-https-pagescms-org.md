@@ -16,6 +16,6 @@ categories:
 tags:
   - blog tool
   - post
-image: jekyll-blog/assets/images/pagescms.jpg
+image: https://github.com/charlih4index/indexbox/blob/main/jekyll-blog/assets/images/pagescms.jpg?raw=true
 layout: post
 ---
