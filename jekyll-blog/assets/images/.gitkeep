@@ -1,1 +1,2 @@
-.gitkeep
+- For your own images, upload them to `jekyll-blog/assets/images/` and reference them as `/blog/assets/images/your-image.png`.
+
