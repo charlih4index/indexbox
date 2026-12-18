@@ -134,6 +134,16 @@ def main() -> None:
         shutil.copy(rss_path, build_html / "rss.xml")
         shutil.copy(atom_path, build_html / "atom.xml")
         print(f"Copied feeds into {build_html}.")
+        # Sandbox list pages linked from the blog posts: MyST does not copy
+        # them into the built site, so do it here (this step already runs
+        # in the deploy workflow after the MyST build).
+        for rel in ("sandbox/c/country.html", "sandbox/p/pokemon.html"):
+            src = root / rel
+            if src.exists():
+                dst = build_html / rel
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(src, dst)
+                print(f"Copied {rel} into {build_html}.")
 
 
 if __name__ == "__main__":
