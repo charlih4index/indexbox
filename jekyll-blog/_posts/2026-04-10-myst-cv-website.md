@@ -10,6 +10,7 @@ tags:
 - cv
 - github pages
 - tutorial
+image: "https://img.youtube.com/vi/KiceHVININs/maxresdefault.jpg"
 description: A step-by-step tutorial on building a personal CV website with MyST Markdown
   and Typst that automatically generates a PDF version of your CV from the same Markdown
   source.

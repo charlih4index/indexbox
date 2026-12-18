@@ -9,6 +9,7 @@ tags:
 - github template
 - github actions
 - pre-commit
+image: "https://img.youtube.com/vi/wj0kAthmusA/maxresdefault.jpg"
 description: A GitHub template that bundles MyST Markdown, GitHub Pages deployment,
   Netlify PR previews, and pre-commit hooks into a ready-to-use starting point.
 ---

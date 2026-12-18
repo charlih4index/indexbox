@@ -2,6 +2,7 @@
 title: "Post title"
 categories: [indexbox]
 tags: [example]
+image: "https://example.com/cover.jpg"  # cover image shown on the blog card
 description: "One-line summary shown on the blog index and in search."
 ---
 

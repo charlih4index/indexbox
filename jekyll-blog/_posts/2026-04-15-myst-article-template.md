@@ -10,6 +10,7 @@ tags:
 - tutorial
 - pdf
 - academic writing
+image: "https://img.youtube.com/vi/iwL-s7aPNYQ/maxresdefault.jpg"
 description: A step-by-step tutorial on writing journal articles in MyST Markdown
   with automatic PDF generation and website deployment using a GitHub template.
 ---
