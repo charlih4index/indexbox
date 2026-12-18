@@ -21,6 +21,7 @@ project:
     - CONDUCT.md
     - CONTRIBUTING.md
     - README.md
+    - jekyll-blog
   # github: opengeos/myst-website-template
   #  thebe:
   #    binder:
@@ -1108,13 +1109,6 @@ project:
         - file: tables/greek-alphabet.md
         - file: tables/vietnamese-vowels.md
         - file: tables/vietnamese-consonants.md
-    - file: blog.md
-      children:
-        - file: tags/myst-markdown.md
-        - file: tags/tutorial.md
-        - file: tags/github-pages.md
-    - pattern: posts/*.md
-      hidden: true
 site:
   nav:
     - title: Home
