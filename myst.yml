@@ -9,6 +9,8 @@ project:
     - japanese/jdict.html
     - japanese/jdict.json
     - japanese/jdict_index.html
+    - sandbox/c/country.html
+    - sandbox/p/pokemon.html
   exclude:
     - _build
     - Thumbs.db
