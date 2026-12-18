@@ -1,0 +1,36 @@
+title: indexbox.com Blog
+description: Notes on indexing, dictionaries, languages, and the indexbox.com project.
+url: "https://indexbox.com"
+baseurl: "/blog"
+lang: en
+timezone: America/Los_Angeles
+
+permalink: /:year/:month/:title/
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Charlih
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

@@ -122,3 +122,8 @@ pages-*/images/
 
 # Private / local files
 private/
+
+# Jekyll blog
+jekyll-blog/_site/
+jekyll-blog/.jekyll-cache/
+jekyll-blog/vendor/
