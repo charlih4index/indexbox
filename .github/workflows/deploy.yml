@@ -108,7 +108,18 @@ jobs:
       - name: Copy static files
         run: |
           cp CNAME ./_build/html/ 2>/dev/null || true
+      - name: Set up Ruby for Jekyll blog
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+          working-directory: jekyll-blog
 
+      - name: Build Jekyll blog into /blog
+        working-directory: jekyll-blog
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --destination "$GITHUB_WORKSPACE/_build/html/blog"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
