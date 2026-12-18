@@ -1,0 +1,15 @@
+---
+title: World Countries list
+date: '2026-11-12'
+author: Charlih
+categories:
+- index
+tags:
+- countries
+- list
+description: World Countries list.
+---
+
+![World Countries list](https://images.unsplash.com/photo-1495149905644-c9f27692c2c3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D)
+
+World Countries list: [open the list](/sandbox/c/country.html).
