@@ -1,0 +1,52 @@
+# Pages CMS configuration for the indexbox.com Jekyll blog.
+# Sign in at https://app.pagescms.org with GitHub and open
+# charlih4index/indexbox to write posts in a web GUI.
+# Saving commits the post file to jekyll-blog/_posts/, which
+# triggers the normal deploy to indexbox.com/blog/.
+media:
+  input: jekyll-blog/assets/images
+  output: /blog/assets/images
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: jekyll-blog/_posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: author
+        label: Author
+        type: string
+        default: Charlih
+      - name: description
+        label: Description (card excerpt + SEO)
+        type: text
+      - name: categories
+        label: Categories
+        type: string
+        list: true
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: image
+        label: Cover image URL (card thumbnail)
+        type: string
+      - name: layout
+        type: string
+        default: post
+        hidden: true
+      - name: body
+        label: Content
+        type: rich-text
+        options:
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
