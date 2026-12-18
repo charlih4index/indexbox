@@ -1,0 +1,21 @@
+---
+title: Post blog to GitHub repo by using Pages CMS https://pagescms.org
+date: 2026-12-18
+author: Charlih Chen
+description: >-
+  Q: For jekyll blog posting, is there another way; like the web GUI to write
+  blog instead of just create new file on /jekyll-blog/_posts/?
+
+  A:
+
+  Yes, the best fit for your setup is Pages CMS: a free, open-source web GUI
+  that sits on top of your GitHub repo. 
+categories:
+  - Blog tool
+  - Post
+tags:
+  - blog tool
+  - post
+image: jekyll-blog/assets/images/pagescms.jpg
+layout: post
+---
