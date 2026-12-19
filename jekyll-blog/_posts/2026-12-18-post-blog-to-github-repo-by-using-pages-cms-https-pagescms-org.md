@@ -44,4 +44,4 @@ repo_root/jekyll-blog/assets/images/pagescms.jpg
 
 ---
 
-!["pagescms pricing"](/jekyll-blog/assets/images/pagescms.jpg)
+!["pagescms pricing"](../jekyll-blog/assets/images/pagescms.jpg)
