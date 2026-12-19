@@ -52,3 +52,9 @@ A:
 ---
 
 !["pagescms pricing"](/assets/images/pagescms.jpg)
+
+```
+![Alt text]({{ site.baseurl }}/assets/images/pagescms.jpg)
+vs.
+!["pagescms pricing"](/assets/images/pagescms.jpg)
+```
