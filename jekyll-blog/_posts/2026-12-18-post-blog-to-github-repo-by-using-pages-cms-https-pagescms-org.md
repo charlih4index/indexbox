@@ -51,4 +51,4 @@ A:
 
 ---
 
-!["pagescms pricing"](../jekyll-blog/assets/images/pagescms.jpg)
+!["pagescms pricing"](/assets/images/pagescms.jpg)
