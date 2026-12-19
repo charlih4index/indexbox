@@ -22,15 +22,13 @@ sites and publishes them together.
 
 Jekyll site uses the follolwing structure to keep assets organized:
 
-\~\~\~
-
+```
 ├── assets  
 │ ├── css  
 │ ├── images &lt;= jekyll-blog/assets/images  
 │ └── js
-
-\~\~\~
+```
 
 e.g.
 
-repo\_root/jekyll-blog/assets/images/pagescms.jpg
+repo_root/jekyll-blog/assets/images/pagescms.jpg
