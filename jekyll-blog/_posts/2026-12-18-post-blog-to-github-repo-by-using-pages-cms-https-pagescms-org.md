@@ -34,7 +34,7 @@ Jekyll site uses the follolwing structure to keep assets organized:
 .
 ├── assets  
 │   ├── css  
-│   ├── images &lt;= jekyll-blog/assets/images  
+│   ├── images <== jekyll-blog/assets/images  
 │   └── js
 ...
 ```
