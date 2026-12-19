@@ -13,7 +13,7 @@ description: >-
 
   ---
 
-  ![pagescms.org pricing](jekyll-blog/assets/images/pagescms.jpg)
+  ![pagescms.org pricing](/jekyll-blog/assets/images/pagescms.jpg)
 categories:
   - Blog tool
   - Post
