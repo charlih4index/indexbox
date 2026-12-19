@@ -31,19 +31,16 @@ Yes, the best fit for your setup is Pages CMS: a free, open-source web GUI that 
 
 Jekyll site uses the follolwing structure to keep assets organized:
 
-\~\~\~
-
+```
 ├── assets  
 │   ├── css  
 │   ├── images &lt;= jekyll-blog/assets/images  
 │   └── js
-
-\~\~\~
-
+```
 e.g.
 
-repo\_root/jekyll-blog/assets/images/pagescms.jpg
+repo_root/jekyll-blog/assets/images/pagescms.jpg
 
 ---
 
-!\[["pagescms](http://pagescms.org) pricing"\](jekyll-blog/assets/images/pagescms.jpg)
+!["pagescms pricing"](/jekyll-blog/assets/images/pagescms.jpg)
