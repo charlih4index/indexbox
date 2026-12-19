@@ -32,15 +32,22 @@ Jekyll site uses the follolwing structure to keep assets organized:
 
 ```
 .
+├── _posts
+│   ├── 2026-12-18-my-post.md <== ![Alt text]({{ site.baseurl }}/assets/images/pagescms.jpg)
 ├── assets  
 │   ├── css  
-│   ├── images <== jekyll-blog/assets/images  
+│   ├── images <== jekyll-blog/assets/images
+|   ├── └──pagescms.jpg
 │   └── js
 ...
 ```
 e.g.
 
 repo_root/jekyll-blog/assets/images/pagescms.jpg
+
+Q: How to using image paths in Jekyll MD file for GitHub Page?
+A:
+![Alt text]({{ site.baseurl }}/assets/images/pagescms.jpg)
 
 ---
 
