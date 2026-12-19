@@ -31,10 +31,12 @@ Yes, the best fit for your setup is Pages CMS: a free, open-source web GUI that 
 Jekyll site uses the follolwing structure to keep assets organized:
 
 ```
+.
 ├── assets  
 │   ├── css  
 │   ├── images &lt;= jekyll-blog/assets/images  
 │   └── js
+...
 ```
 e.g.
 
