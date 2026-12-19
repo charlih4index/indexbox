@@ -10,6 +10,10 @@ description: >-
 
   Yes, the best fit for your setup is Pages CMS: a free, open-source web GUI
   that sits on top of your GitHub repo. By using it to post blog on GitHub page.
+
+  ---
+
+  ![pagescms.org pricing](jekyll-blog/assets/images/pagescms.jpg)
 categories:
   - Blog tool
   - Post
