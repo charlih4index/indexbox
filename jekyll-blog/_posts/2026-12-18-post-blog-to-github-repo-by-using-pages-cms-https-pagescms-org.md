@@ -54,7 +54,7 @@ A:
 !["pagescms pricing"](/assets/images/pagescms.jpg)
 
 ```
-![Alt text]({{ site.baseurl }}/assets/images/pagescms.jpg)
+![Alt text]({{ site.baseurl }}/assets/images/pagescms.jpg) <== OK
 vs.
-!["pagescms pricing"](/assets/images/pagescms.jpg)
+!["pagescms pricing"](/assets/images/pagescms.jpg) <== Not OK
 ```
