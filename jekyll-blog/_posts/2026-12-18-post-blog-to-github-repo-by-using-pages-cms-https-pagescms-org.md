@@ -40,8 +40,6 @@ Jekyll site uses the follolwing structure to keep assets organized:
 
 \~\~\~
 
-...
-
 e.g.
 
 repo\_root/jekyll-blog/assets/images/pagescms.jpg
