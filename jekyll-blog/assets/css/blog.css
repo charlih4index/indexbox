@@ -44,3 +44,9 @@ code { font-family: ui-monospace, Consolas, monospace; }
 .card-author { line-height: 1.3; }
 .card-author time { opacity: .7; }
 .read-more { margin-left: auto; font-weight: 600; text-decoration: none; white-space: nowrap; }
+
+/* Markdown tables (GitHub-style borders) */
+table { display: block; width: max-content; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+th, td { border: 1px solid #8886; padding: .45rem .7rem; text-align: left; vertical-align: top; }
+th { font-weight: 700; background: rgba(127,127,127,.12); }
+tbody tr:nth-child(even) { background: rgba(127,127,127,.06); }
