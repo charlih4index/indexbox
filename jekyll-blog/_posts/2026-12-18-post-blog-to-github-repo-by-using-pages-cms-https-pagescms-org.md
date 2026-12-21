@@ -15,8 +15,8 @@ description: >-
 
   ![pagescms.org pricing](/jekyll-blog/assets/images/pagescms.jpg)
 categories:
-  - Blog tool
-  - Post
+  - blog tool
+  - post
 tags:
   - blog tool
   - post
