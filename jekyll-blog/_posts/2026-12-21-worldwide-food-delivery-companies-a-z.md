@@ -4,7 +4,6 @@ date: 2026-12-21
 author: Charlih Chen
 description: 59 food delivery services and brands, organized alphabetically.
 categories:
-  - food delivery services
   - index
 tags:
   - food delivery services
