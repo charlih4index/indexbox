@@ -183,10 +183,57 @@ def fix_sitemap_and_robots(root: Path) -> None:
         print("Rewrote Sitemap lines in robots.txt.")
 
 
+def fix_page_metadata(root: Path) -> None:
+    """Give MyST pages canonical/og:url and absolute og:image URLs.
+
+    The static MyST build does not know the public origin (same root cause
+    as the sitemap pre.render placeholder, verified live 2026-12-20): pages
+    embed "domain": "http://pre.render", carry no canonical link or og:url,
+    and og:image is root-relative, which social scrapers reject. The Jekyll
+    blog already emits all of these correctly, so skip blog/ (and the
+    /posts/ redirects, which carry their own canonical).
+    """
+    build_html = root / "_build" / "html"
+    if not build_html.exists():
+        return
+    changed = 0
+    for page in build_html.rglob("*.html"):
+        rel = page.relative_to(build_html)
+        if rel.parts[0] in ("blog", "posts") or rel.name == "404.html":
+            continue
+        text = page.read_text(encoding="utf-8", errors="replace")
+        if "</head>" not in text:
+            continue
+        fixed = text.replace("http://pre.render", SITE_URL)
+        # Absolute og:image (scrapers require a full URL).
+        fixed = re.sub(
+            r'(<meta property="og:image" content=")(/[^"]*)(")',
+            lambda m: m.group(1) + SITE_URL + m.group(2) + m.group(3),
+            fixed,
+        )
+        if 'rel="canonical"' not in fixed:
+            if rel.name == "index.html":
+                url_path = "/" + "/".join(rel.parts[:-1])
+                url_path = url_path.rstrip("/") + "/"
+            else:
+                url_path = "/" + "/".join(rel.parts)
+            canonical = SITE_URL + url_path
+            tags = f'<link rel="canonical" href="{canonical}"/>'
+            if 'property="og:url"' not in fixed:
+                tags += f'<meta property="og:url" content="{canonical}"/>'
+            fixed = fixed.replace("</head>", tags + "</head>", 1)
+        if fixed != text:
+            page.write_text(fixed, encoding="utf-8")
+            changed += 1
+    if changed:
+        print(f"Fixed canonical/og metadata on {changed} pages.")
+
+
 def main() -> None:
     root = Path(__file__).parent
     copy_sandbox_lists(root)
     fix_sitemap_and_robots(root)
+    fix_page_metadata(root)
     posts_dir = root / "jekyll-blog" / "_posts"
     posts = [p for p in (parse_post(f) for f in posts_dir.glob("*.md")) if p]
     posts.sort(key=lambda p: p["date"], reverse=True)
