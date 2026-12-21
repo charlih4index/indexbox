@@ -4,7 +4,6 @@ date: 2026-12-21
 author: Charlih Chen
 description: 44 ridesharing and ride-hailing services, organized alphabetically.
 categories:
-  - ridesharing
   - index
 tags:
   - Ridesharing
