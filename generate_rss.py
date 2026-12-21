@@ -154,9 +154,39 @@ def copy_sandbox_lists(root: Path) -> None:
             print(f"Copied {rel} into {build_html}.")
 
 
+def fix_sitemap_and_robots(root: Path) -> None:
+    """Replace MyST's http://pre.render placeholder in sitemap/robots.
+
+    The static MyST build does not know the public origin, so the live
+    sitemap.xml lists every page under http://pre.render and robots.txt
+    points crawlers at http://pre.render/sitemap.xml (verified live
+    2026-12-20). Rewrite both to https://indexbox.com and advertise the
+    Jekyll blog sitemap alongside the main one.
+    """
+    build_html = root / "_build" / "html"
+    if not build_html.exists():
+        return
+    sitemap = build_html / "sitemap.xml"
+    if sitemap.exists():
+        text = sitemap.read_text(encoding="utf-8")
+        fixed = text.replace("http://pre.render", "https://indexbox.com")
+        if fixed != text:
+            sitemap.write_text(fixed, encoding="utf-8")
+            print("Rewrote pre.render URLs in sitemap.xml.")
+    robots = build_html / "robots.txt"
+    if robots.exists():
+        lines = [ln for ln in robots.read_text(encoding="utf-8").splitlines()
+                 if not ln.lower().startswith("sitemap:")]
+        lines += ["Sitemap: https://indexbox.com/sitemap.xml",
+                  "Sitemap: https://indexbox.com/blog/sitemap.xml"]
+        robots.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        print("Rewrote Sitemap lines in robots.txt.")
+
+
 def main() -> None:
     root = Path(__file__).parent
     copy_sandbox_lists(root)
+    fix_sitemap_and_robots(root)
     posts_dir = root / "jekyll-blog" / "_posts"
     posts = [p for p in (parse_post(f) for f in posts_dir.glob("*.md")) if p]
     posts.sort(key=lambda p: p["date"], reverse=True)
