@@ -349,3 +349,25 @@ No countries in this list begin with X.
 | Zimbabwe | Harare | Africa | ZWG / USD | ZW | ZWE | +263 | .zw |
 
 ---
+
+## Notes
+
+1. **Country coverage:** This list includes the 193 UN member states plus the two UN observer states, Palestine and the Holy See. Dependent territories are excluded. [\[](https://www.un.org/en/model-united-nations/un-glance)[un.org](http://un.org)[\]](https://www.un.org/en/model-united-nations/un-glance)
+2. **Currency:** Three-letter currency values use ISO 4217 codes. Multiple currencies are shown for selected countries.
+3. **Telephone codes:** Caribbean countries sharing the +1 country calling code include their regional numbering prefixes for easier identification.
+4. **Internet domains:** The domain column shows the primary country-code top-level domain, not every domain available for that country.
+5. **Bulgaria:** Adopted the euro (EUR) on January 1, 2026. [\[economy-fi....](https://economy-finance.ec.europa.eu/euro/eu-countries-and-euro/bulgaria-and-euro_en)[europa.eu](http://europa.eu)[\]](https://economy-finance.ec.europa.eu/euro/eu-countries-and-euro/bulgaria-and-euro_en)
+6. **Equatorial Guinea:** Ciudad de la Paz officially replaced Malabo as capital in January 2026. [\[](https://boe.gob.gq/files/LA%20PAZ%20CAPITAL%20DE%20G.E..pdf)[boe.gob.gq](http://boe.gob.gq)[\]](https://boe.gob.gq/files/LA%20PAZ%20CAPITAL%20DE%20G.E..pdf)
+7. **Indonesia:** Jakarta remains the capital pending the formal relocation to Nusantara. [\[](https://inp.polri.go.id/artikel/jakarta-remains-national-capital-pending-presidential-decree-constitutional-court)[inp.polri.go.id](http://inp.polri.go.id)[\]](https://inp.polri.go.id/artikel/jakarta-remains-national-capital-pending-presidential-decree-constitutional-court)
+8. **Zimbabwe:** Zimbabwe Gold (ZWG) is the domestic currency, with the US dollar also in use. [\[](https://www.travel-info.co.zw/essentials/currency-and-money)[travel-info.co.zw](http://travel-info.co.zw)[\]](https://www.travel-info.co.zw/essentials/currency-and-money)
+9. **Special capitals:** Countries such as South Africa, Bolivia, and Eswatini have separate administrative, legislative, judicial, or constitutional capitals.
+10. **Geography:** Transcontinental classifications and some capital designations vary depending on the reference standard.
+
+### References
+
+- [REST Countries API field documentation](https://github.com/restcountries/restcountries/blob/master/FIELDS_V4.md)
+- [ISO 3166 country code reference](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes)
+- [United Nations country membership](https://www.un.org/en/model-united-nations/un-glance)
+- [Country calling codes and Internet domains](https://countries.world/country-codes/)
+
+**Formatting note:** I preserved your requested Markdown structure, arranged all entries alphabetically, and used ISO currency abbreviations to keep the tables compact and easy to copy.
