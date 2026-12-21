@@ -1,7 +1,7 @@
 ---
 title: Pokemon Go list
 date: 2025-11-12
-author: Charlih
+author: Charlih Chen
 description: The blog to post a complete up-2-date Pokemon Go list.
 categories:
   - index
