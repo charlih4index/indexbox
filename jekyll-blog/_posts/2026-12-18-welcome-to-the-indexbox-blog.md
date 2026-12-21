@@ -1,7 +1,7 @@
 ---
 title: Welcome to the indexbox.com blog
 date: 2026-12-18
-author: Charlih
+author: Charlih Chen
 description: >-
   The indexbox.com blog now runs on Jekyll, inside the same site as the
   dictionaries.
