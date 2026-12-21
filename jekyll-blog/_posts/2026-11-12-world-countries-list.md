@@ -371,3 +371,19 @@ No countries in this list begin with X.
 - [Country calling codes and Internet domains](https://countries.world/country-codes/)
 
 **Formatting note:** I preserved your requested Markdown structure, arranged all entries alphabetically, and used ISO currency abbreviations to keep the tables compact and easy to copy.
+
+Added **Taiwan 🇹🇼** to the **T section**, alphabetically before Tajikistan.
+
+## T (Updated)
+
+| Country | Capital | Continent | Currency | ISO-2 | ISO-3 | Telephone | Domain |
+| ---------- | -------- | --------- | -------- | ----- | ----- | --------- | ------ |
+| Taiwan | Taipei | Asia | TWD | TW | TWN | +886 | .tw |
+| Tajikistan | Dushanbe | Asia | TJS | TJ | TJK | +992 | .tj |
+| Tanzania | Dodoma | Africa | TZS | TZ | TZA | +255 | .tz |
+
+Taiwan's details are verified against its ISO, currency, telephone, and internet domain references. [\[](https://localedb.org/countries/TW)[localedb.org](http://localedb.org)[\]](https://localedb.org/countries/TW), [\[](https://www.geocountries.com/codes/taiwan)[geocountries.com](http://geocountries.com)[\]](https://www.geocountries.com/codes/taiwan)
+
+**Updated list total: 196 entries.**
+
+The original 195 entries remain unchanged.
