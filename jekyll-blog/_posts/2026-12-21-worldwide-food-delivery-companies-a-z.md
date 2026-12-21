@@ -5,8 +5,10 @@ author: Charlih Chen
 description: 59 food delivery services and brands, organized alphabetically.
 categories:
   - food delivery services
+  - index
 tags:
   - food delivery services
+  - index
 image: https://t4.ftcdn.net/jpg/10/38/43/11/240_F_1038431110_uxjTzN53QVB8xxipwYSUQRgeZiatDvCV.jpg
 layout: post
 ---
