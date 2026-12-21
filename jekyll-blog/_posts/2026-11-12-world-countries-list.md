@@ -1,7 +1,7 @@
 ---
 title: World Countries list
 date: 2026-11-12
-author: Charlih
+author: Charlih Chen
 description: A numbered list of the world's countries, from Afghanistan to Zimbabwe.
 categories:
   - index
