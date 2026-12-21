@@ -294,6 +294,7 @@ The list uses ISO country codes, international telephone calling codes, and coun
 
 | Country | Capital | Continent | Currency | ISO-2 | ISO-3 | Telephone | Domain |
 | ------------------- | ------------- | ------------- | -------- | ----- | ----- | --------- | ------ |
+| Taiwan | Taipei | Asia | TWD | TW | TWN | +886 | .tw |
 | Tajikistan | Dushanbe | Asia | TJS | TJ | TJK | +992 | .tj |
 | Tanzania | Dodoma | Africa | TZS | TZ | TZA | +255 | .tz |
 | Thailand | Bangkok | Asia | THB | TH | THA | +66 | .th |
