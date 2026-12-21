@@ -2,7 +2,7 @@
 title: Worldwide Ridesharing Companies (A–Z)
 date: 2026-12-21
 author: Charlih Chen
-description: 44 ridesharing and ride-hailing services, organized alphabetically.
+description: 45 ridesharing and ride-hailing services, organized alphabetically.
 categories:
   - index
 tags:
@@ -13,7 +13,7 @@ layout: post
 ---
 # Worldwide Ridesharing & Ride-Hailing Services (A–Z)
 
-**Entries:** 44  
+**Entries:** 45  
 **Updated:** December 2026  
 **Format:** Name | Company URL | Logo/icon | App | Main markets | Founded (Born) | Other services / notes
 
@@ -134,6 +134,7 @@ layout: post
 | Name | Company URL | Logo / icon | App | Main markets | Born | Others / notes |
 |---|---|---|---|---|---|---|
 | Rapido | [Website](https://www.rapido.bike/) | [<img src="https://www.google.com/s2/favicons?domain=www.rapido.bike&sz=64" width="32" height="32" alt="Rapido website icon" />](https://www.rapido.bike/) | [App / site](https://www.rapido.bike/) | India | 2014 | Bike taxis; auto-rickshaws; cars; Vehicle categories vary by city |
+| Robotaxi (Tesla) | [Website](https://www.tesla.com/robotaxi) | [<img src="https://www.google.com/s2/favicons?domain=www.tesla.com&sz=64" width="32" height="32" alt="Robotaxi (Tesla) website icon" />](https://www.tesla.com/robotaxi) | [App / site](https://www.tesla.com/robotaxi) | United States (Texas; Florida; San Francisco Bay Area) | 2025 | Autonomous ride-hailing by Tesla; Model Y and Cybercab; Robotaxi app |
 | Ryde | [Website](https://www.rydesharing.com/) | [<img src="https://www.google.com/s2/favicons?domain=www.rydesharing.com&sz=64" width="32" height="32" alt="Ryde website icon" />](https://www.rydesharing.com/) | [App / site](https://www.rydesharing.com/) | Singapore | 2013 | Ride-hailing; carpooling; Local booking platform |
 
 ## S
