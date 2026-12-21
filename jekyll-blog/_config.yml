@@ -4,6 +4,7 @@ url: "https://indexbox.com"
 baseurl: "/blog"
 lang: en
 timezone: America/Los_Angeles
+future: true # publish posts immediately even if dated ahead (Pages CMS may use UTC date)
 
 permalink: /:year/:month/:title/
 markdown: kramdown
