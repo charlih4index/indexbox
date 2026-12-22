@@ -13,7 +13,6 @@ tags:
 image: https://static.vecteezy.com/system/resources/previews/000/087/528/non_2x/hand-drawn-chinese-zodiac-vectors.jpg
 layout: post
 ---
-
 | No. | Sign Name | Chinese | Zodiac Years | Sign Logo | Opposite Sign |
 | --- | --------- | ------- | ---------------- | --------- | ------------- |
 | 1 | Rat | 鼠 | 2008, 2020, 2032 | 🐀 | Horse |
@@ -31,7 +30,7 @@ layout: post
 
 --
 
-!\[12 Chinese Zodiac Signs (十二生肖)\]([https://pixabay.com/images/download/woelfinsaphira-chinese-2417918\_1920.jpg](https://pixabay.com/images/download/woelfinsaphira-chinese-2417918_1920.jpg))
+![12 Chinese Zodiac Signs (十二生肖)](https://pixabay.com/images/download/woelfinsaphira-chinese-2417918_1920.jpg)
 
 --
 
