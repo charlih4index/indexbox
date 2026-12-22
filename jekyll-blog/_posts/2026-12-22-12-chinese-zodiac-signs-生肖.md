@@ -2,6 +2,9 @@
 title: 12 Chinese Zodiac Signs (生肖)
 date: 2026-12-22
 author: Charlih Chen
+description: |-
+  12 Chinese Zodiac Signs (生肖)
+  生肖是以十二種動物（鼠、牛、虎、兔、龍、蛇、馬、羊、猴、雞、狗、豬）的中國傳統民俗列表。
 categories:
   - Index
 tags:
