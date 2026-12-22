@@ -1,7 +1,7 @@
 ---
 title: 12 Zodiac Signs AKA. Western Astrology
 date: 2026-12-22
-author: Charlih
+author: Charlih Chen
 description: 12 占星 AKA. 12 Zodiac Signs
 categories:
   - Index
