@@ -23,6 +23,8 @@ layout: post
 
 > **App:** Links lead to the brand website or app page, where downloads may be offered; they are not direct verified App Store links. “—” under Born means a founding date has not been independently verified for this list.
 
+**Jump to:** [A](#a) · [B](#b) · [C](#c) · [D](#d) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
+
 ## #
 
 | Name | Company URL | Logo / icon | App | Main markets | Born | Others / notes |

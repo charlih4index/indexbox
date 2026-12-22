@@ -23,6 +23,8 @@ layout: post
 
 > **App:** Links lead to the company website or app landing page, not necessarily directly to an app-store listing. **Born:** founding or service launch year if source-grounded; `—` means not verified in this directory.
 
+**Jump to:** [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [W](#w) · [Y](#y) · [Z](#z)
+
 ## #
 
 | Name | Company URL | Logo/icon | App | Main markets | Born | Others |
