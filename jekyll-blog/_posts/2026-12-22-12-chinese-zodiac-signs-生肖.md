@@ -10,7 +10,7 @@ categories:
 tags:
   - Chinese Zodiac
   - 生肖
-image: https://www.vecteezy.com/vector-art/87528-hand-drawn-chinese-zodiac-vectors
+image: https://static.vecteezy.com/system/resources/previews/000/087/528/non_2x/hand-drawn-chinese-zodiac-vectors.jpg
 layout: post
 ---
 | No. | Sign Name | Chinese | Zodiac Years     | Sign Logo | Opposite Sign |
