@@ -2,13 +2,13 @@
 title: 12 Zodiac Signs AKA. Western Astrology
 date: 2026-12-22
 author: Charlih Chen
-description: 12 占星 AKA. 12 Zodiac Signs
+description: 12 占星 AKA. 12 Zodiac Signs as reference for horoscope.
 categories:
   - Index
 tags:
   - Zodiac
   - 占星
-image: https://c.pxhere.com/photos/b2/73/venice_venetia_italy_piazza_san_marco_clock_torre_dell_orologio_st_mark's_clocktower_san_marco_square-983558.jpg!s2
+image: https://www.vecteezy.com/photo/36105210-ai-generated-zodiac-signs-in-the-zodiac-circle-against-the-background-of-the-starry-sky-ai-generated
 layout: post
 ---
 | No. | Sign Name   | Period (MM/DD) | Sign Logo | Opposite Sign |
