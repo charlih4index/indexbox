@@ -2,7 +2,7 @@
 title: Worldwide Ridesharing Companies (A–Z)
 date: 2026-12-21
 author: Charlih Chen
-description: 45 ridesharing and ride-hailing services, organized alphabetically.
+description: 46 ridesharing and ride-hailing services, organized alphabetically.
 categories:
   - index
 tags:
@@ -13,7 +13,7 @@ layout: post
 ---
 # Worldwide Ridesharing & Ride-Hailing Services (A–Z)
 
-**Entries:** 45  
+**Entries:** 46  
 **Updated:** December 2026  
 **Format:** Name | Company URL | Logo/icon | App | Main markets | Founded (Born) | Other services / notes
 
@@ -182,6 +182,12 @@ layout: post
 | Yandex Go | [Website](https://go.yandex/) | [<img src="https://www.google.com/s2/favicons?domain=go.yandex&sz=64" width="32" height="32" alt="Yandex Go website icon" />](https://go.yandex/) | [App / site](https://go.yandex/) | Eurasia; other markets | — | Ride-hailing; taxis; Regional coverage varies |
 | Yango | [Website](https://yango.com/) | [<img src="https://www.google.com/s2/favicons?domain=yango.com&sz=64" width="32" height="32" alt="Yango website icon" />](https://yango.com/) | [App / site](https://yango.com/) | Africa; Middle East; other markets | — | Ride-hailing; super-app; Regional brand and app |
 | Yassir | [Website](https://yassir.com/) | [<img src="https://www.google.com/s2/favicons?domain=yassir.com&sz=64" width="32" height="32" alt="Yassir website icon" />](https://yassir.com/) | [App / site](https://yassir.com/) | North Africa | — | Ride-hailing; super-app; Also local delivery options |
+
+## Z
+
+| Name | Company URL | Logo / icon | App | Main markets | Born | Others / notes |
+|---|---|---|---|---|---|---|
+| Zoox | [Website](https://zoox.com/) | [<img src="https://www.google.com/s2/favicons?domain=zoox.com&sz=64" width="32" height="32" alt="Zoox website icon" />](https://zoox.com/) | [App / site](https://zoox.com/) | United States (Las Vegas; San Francisco) | 2014 | Autonomous ride-hailing by Amazon; Purpose-built robotaxi; Zoox app, also on Uber in Las Vegas |
 
 ## Sources and reference directories
 
