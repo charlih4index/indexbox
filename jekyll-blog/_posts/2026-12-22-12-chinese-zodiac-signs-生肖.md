@@ -30,7 +30,7 @@ layout: post
 
 --
 
-![12 Chinese Zodiac Signs (十二生肖)](https://pixabay.com/images/download/woelfinsaphira-chinese-2417918_1920.jpg)
+![12 Chinese Zodiac Signs (十二生肖)](https://pixabay.com/images/download/woelfinsaphira-chinese-2417918_1920.jpg){: style="width: 50%;" }
 
 --
 
