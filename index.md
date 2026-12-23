@@ -40,6 +40,8 @@ fig-self8.
 
 Newest post: [newest.md](newest/newest.md)
 
+Find a new way to post "index by" by using blogging way. Here is the URL: https://indexbox.com/blog.
+
 :::{div}
 :class: indexbox-category-columns
 
