@@ -2,7 +2,7 @@
 title: Job / Occupation  list (A-Z)
 date: 2026-12-23
 author: Charlih Chen
-description: List job title sorting by A to Z.
+description: Sort the list of job titles from A to Z.
 categories:
   - Index
 tags:
